@@ -288,7 +288,7 @@ export function PublicBooking() {
               selectedDate={null}
               onSelectDate={handleSelectDate}
               minDate={minDate}
-              maxDate={maxDate}
+              maxDate={maxDate ?? ""}
               disabled={loadingSlots}
             />
           </div>

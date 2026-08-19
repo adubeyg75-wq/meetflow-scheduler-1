@@ -14,7 +14,7 @@ function resolveAllowedOrigins(): string[] {
   return appOrigin ? [appOrigin] : [];
 }
 
-export interface CorsHeaders {
+export interface CorsHeaders extends Record<string, string> {
   "Access-Control-Allow-Origin": string;
   "Access-Control-Allow-Methods": string;
   "Access-Control-Allow-Headers": string;
@@ -56,6 +56,6 @@ export function buildDashboardCorsHeaders(request: Request): CorsHeaders | null 
   };
 }
 
-export function handleOptions(request: Request, headers: CorsHeaders): Response {
+export function handleOptions(_request: Request, headers: CorsHeaders): Response {
   return new Response(null, { status: 204, headers });
 }

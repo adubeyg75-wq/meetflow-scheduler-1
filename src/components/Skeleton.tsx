@@ -1,5 +1,3 @@
-import type { ReactNode } from "react";
-
 interface SkeletonProps {
   className?: string;
   "aria-label"?: string;
